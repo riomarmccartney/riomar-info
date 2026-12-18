@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@next/third-parties": "15.1.12",
+    "@sentry/nextjs": "^10.78.2",
     "next": "15.1.12",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
