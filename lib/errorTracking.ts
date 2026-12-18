@@ -21,7 +21,8 @@ export function errorTrackingEnvironment(
   vercelEnv: string | undefined,
   gitBranch: string | undefined,
 ): 'production' | 'staging' | null {
-  if (gitBranch === 'staging') return 'staging'
+  // The staging branch is named `staging` in some repos and `develop` in others.
+  if (gitBranch === 'staging' || gitBranch === 'develop') return 'staging'
   if (vercelEnv === 'production') return 'production'
   return null
 }
